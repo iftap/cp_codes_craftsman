@@ -1,0 +1,1 @@
+{"name":"Local: pr2","url":"d:\\c++\\pr2.cpp","tests":[{"id":1777822375250,"input":"6\n5 10 2 3 14 5","output":""},{"id":1777822379216,"input":"2 1 100","output":""}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\c++\\pr2.cpp","group":"local","local":true}

@@ -1,0 +1,1 @@
+{"name":"Local: max_dist_from_each_node","url":"d:\\topics\\graphs\\DFS\\max_dist_from_each_node.cpp","tests":[{"id":1774618103351,"input":"5\n1 2\n1 3\n3 4\n3 5\n","output":"2 3 2 3 3"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\topics\\graphs\\DFS\\max_dist_from_each_node.cpp","group":"local","local":true}

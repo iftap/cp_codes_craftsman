@@ -1,0 +1,1 @@
+{"name":"Local: problem","url":"d:\\c++\\problem.cpp","tests":[{"id":1773415010995,"input":"3 0\n2\n1 2\n3\n10 1 2\n4 \n1 1 1 1","output":"2\n3\n2"},{"id":1773415036874,"input":"3 1\n2\n1 2\n3\n10 1 2\n4\n1 1 1 1","output":"2\n10\n2"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\c++\\problem.cpp","group":"local","local":true}

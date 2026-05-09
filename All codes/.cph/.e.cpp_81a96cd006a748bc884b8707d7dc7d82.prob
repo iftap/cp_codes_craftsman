@@ -1,0 +1,1 @@
+{"name":"Local: e","url":"d:\\c++\\e.cpp","tests":[{"id":1777997934845,"input":"1\n5 6\n1 2 3 4 5\n1 1 9\n1 2 8\n1 3 3\n1 4 3\n1 5 11\n2 2 5","output":"22"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\c++\\e.cpp","group":"local","local":true}

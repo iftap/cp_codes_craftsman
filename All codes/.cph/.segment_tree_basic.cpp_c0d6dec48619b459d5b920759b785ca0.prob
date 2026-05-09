@@ -1,0 +1,1 @@
+{"name":"Local: segment_tree_basic","url":"d:\\c++\\segment_tree_basic.cpp","tests":[{"id":1766671665988,"input":"7 \n9 8 11 100 4 2 7 \n5 \n1 2 100 200 5 \n","output":"2\n4\n1"}],"interactive":false,"memoryLimit":1024,"timeLimit":3000,"srcPath":"d:\\c++\\segment_tree_basic.cpp","group":"local","local":true}
